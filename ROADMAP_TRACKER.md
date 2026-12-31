@@ -1,5 +1,7 @@
 # Clementine Roadmap Tracker
 
+> **2026-12-31:** The owner selected Rust. The application migration is prepared on `refactor/rust-migration`; see [migration evidence](tracks/ongoing/rust-migration/README.md). The historical scores below have not been recalculated or approved for the Rust port.
+
 Initial baseline date: 2026-12-23. The original source audit was application repository `/home/user/clementine`, branch `main`, commit `52bf9cf`; that was the pre-implementation baseline. The current tracked score is **8 implemented / 100 and 6 verified / 100** according to the rows below. P1.1 evidence is on `feature/phase-1.1-build-conventions`; P1.2 is implemented and verified on `codex/phase-1.2-memory-failure-rules`, based on `origin/develop`. P0.2 still awaits module-owner sign-off.
 
 Status: `Not Started | In Progress | Blocked | Implemented | Verified | Completed`. Verification status is separate: `Not Run | Failed | Passed | Reviewed`. Feature decision: `Not Evaluated | Proposed | Approved | Deferred | Rejected`.

@@ -16,3 +16,5 @@
 - [Development environment](environments/development-environment.md)
 - [Git workflow](standards/git-workflow.md)
 - [P1.2 reconnaissance and implementation plan](tracks/ongoing/ashimanaushad-phase-1.2-memory-failure-rules/README.md)
+
+- [Rust migration](tracks/ongoing/rust-migration/README.md)
